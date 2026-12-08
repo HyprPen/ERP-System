@@ -1,0 +1,1 @@
+"""Academic structure management module."""

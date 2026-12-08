@@ -1,0 +1,42 @@
+# Python / uv / Pytest
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js / Playwright
+node_modules/
+.next/
+out/
+dist/
+build/
+playwright-report/
+test-results/
+blob-report/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env.local
+
+# Local Storage & Email Outbox (Dev/Test Artifacts)
+backend/.local_storage/
+backend/.local_outbox/
+
+# Supabase CLI temp state
+supabase/.temp/
+supabase/.branches/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
